@@ -1,0 +1,41 @@
+package edu.poo.recurso.dominio;
+
+import java.io.File;
+import javafx.stage.Screen;
+import javafx.scene.paint.Stop;
+import javafx.scene.paint.Color;
+
+public class Configuracion {
+
+    //Ventan Principal APP
+    public final static int ANCHO_APP = (int) (Screen.getPrimary().
+            getBounds().getWidth() * 0.8);
+
+    public final static int ALTO_APP = (int) (Screen.getPrimary().
+            getBounds().getHeight() * 0.8);
+
+    //Persistencia
+    public final static String SEPARADOR_COLUMNAS = ";";
+    public final static String SEPARADOR_CARPETA = File.separator;
+    public final static String PERSISTENCIA_NOMBRE1 = "GenerosMusicales.txt";
+    public final static String PERSISTENCIA_NOMBRE2 = "Canciones.txt";
+    //Panel Cabecera
+    public final static double CABECERA_ALTO_PORCENTAJE = 0.1;
+    public final static String CABECERA_COLOR_FONDO = "-fx-background-color: #C3A7E8;"
+            + "-fx-background-color:linear-gradient(#2E2E2E,#C3A7E8, #F7D6E0); ";
+
+    //Degradee Kuromi
+    public final static String DEGRADE_BORDE = "#C0C0C0";
+    public final static Stop[] DEGRADE_ARREGLO = new Stop[]{
+        new Stop(0, Color.web("#2E2E2E")),
+        new Stop(0.5, Color.web("#C3A7E8")),
+        new Stop(1, Color.web("#F7D6E0"))};
+
+    // Los fonditos
+    public final static String FONDOS[] = {
+        "fondoCategoCrear1.png",
+        "fondoCategoCrear2.png",
+        "fondoCategoCrear3.png",
+        "fondoCategoCrear4.png"
+    };
+}
