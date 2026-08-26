@@ -150,7 +150,7 @@ public class VistaGeneroCrear extends SubScene {
         miGrilla.add(panelImagen, 1, 4);
 
         //Quinta fila de la grilla
-        Button btnGrabar = new Button("Crear genero");
+        Button btnGrabar = new Button("Crear genero:");
         btnGrabar.setMaxWidth(columna2);
         btnGrabar.setTextFill(Color.web("#6C3483"));
         btnGrabar.setFont(Font.font("Vertana", FontWeight.BOLD, 14));
